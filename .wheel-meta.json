@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1072,
+  "structure": "umbrella",
+  "slug": "perthhomeloanbroker-112",
+  "project": "home-loan-brokers-perth-quotes-explained-7efe5fdf221a19d325d22b",
+  "parent_t1_ref": "perthhomeloanbroker-155",
+  "node_role": "feeder",
+  "money_target": "perthhomeloanbroker.com.au",
+  "primary_kw": "home loan brokers perth quotes explained",
+  "intended_url": "http://home-loan-brokers-perth-quotes-explained-7efe5fdf221a19d325d22b.s3-website-ap-southeast-2.amazonaws.com/index.html",
+  "tier": "T2",
+  "writeback_nonce": "8af909c66791159e",
+  "links": [
+    {
+      "target_url": "https://aumedia.neocities.org/home-loan-brokers-perth-myths-8a4dca085ee27843dfd101eb5642a247c/",
+      "anchor": "more on home loan brokers perth myths",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
